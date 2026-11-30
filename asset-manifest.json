@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.7c85abf7.css",
-    "main.js": "/static/js/main.1e443c28.js",
+    "main.js": "/static/js/main.6dc8f1db.js",
     "static/js/453.068725cb.chunk.js": "/static/js/453.068725cb.chunk.js",
     "static/media/pride1.webp": "/static/media/pride1.d5002a471af62439f0a9.webp",
     "static/media/pride2.webp": "/static/media/pride2.4f09c9717eb5242bc366.webp",
@@ -10,7 +10,6 @@
     "static/media/Fareess.webp": "/static/media/Fareess.a3261b973ecdd8b46479.webp",
     "static/media/Nadia.webp": "/static/media/Nadia.863744f5abed35074935.webp",
     "static/media/tote6.webp": "/static/media/tote6.095e7a46eb70c7dfb0a9.webp",
-    "static/media/Emily.webp": "/static/media/Emily.c168d9e6db800115b650.webp",
     "static/media/tote1.webp": "/static/media/tote1.06d6af0b472203d1dd3c.webp",
     "static/media/Tote Bag 2.webp": "/static/media/Tote Bag 2.e68e80911499a453862e.webp",
     "static/media/HomePageImage.webp": "/static/media/HomePageImage.addebb85c7ac8dec69c3.webp",
@@ -25,7 +24,6 @@
     "static/media/WECS Team.webp": "/static/media/WECS Team.b2eb9ee4d0d2fb04c151.webp",
     "static/media/Tobi.webp": "/static/media/Tobi.d971e1d9c5c65c64601b.webp",
     "static/media/Jenny.webp": "/static/media/Jenny.8595b5cacd8a3a534fa5.webp",
-    "static/media/Dilpreet.webp": "/static/media/Dilpreet.253a6d6d6e4b9a6dcca4.webp",
     "static/media/ByteSizeHackathon.png": "/static/media/ByteSizeHackathon.74a8e978dde88ffbd234.png",
     "static/media/Joti.webp": "/static/media/Joti.88b4670df903034c0e68.webp",
     "static/media/old WECS Team.webp": "/static/media/old WECS Team.1dbcd423c94f0b26ad30.webp",
@@ -35,16 +33,14 @@
     "static/media/tote3.webp": "/static/media/tote3.7ef68db350691c1aa9ed.webp",
     "static/media/tote5.webp": "/static/media/tote5.6d27d332d858401990b0.webp",
     "static/media/CodeHer.webp": "/static/media/CodeHer.d583efaf37be4415232c.webp",
-    "static/media/Sydney.webp": "/static/media/Sydney.1b1ba1917826a053bada.webp",
-    "static/media/Aashna.webp": "/static/media/Aashna.fb93a5a2275f4d3f7dc5.webp",
     "static/media/SponsorTiers.webp": "/static/media/SponsorTiers.dd1f2b4844e66a21eea4.webp",
     "static/media/Chizara.webp": "/static/media/Chizara.097a631957f01569213f.webp",
     "static/media/Helena.webp": "/static/media/Helena.51d2d6fb1a0f4d481a96.webp",
+    "static/media/Dilpreet.webp": "/static/media/Dilpreet.dbc6a4f61df277f8acc4.webp",
     "static/media/tote4.webp": "/static/media/tote4.de7f627c521c992955a4.webp",
     "static/media/Tanvi.webp": "/static/media/Tanvi.58442290d4b3c7dba558.webp",
     "static/media/WECS Logo.webp": "/static/media/WECS Logo.2a2e1687c2f4d5a9c0df.webp",
     "static/media/embracing failure panel.webp": "/static/media/embracing failure panel.31e65cb033e005477547.webp",
-    "static/media/Amy.webp": "/static/media/Amy.ff6ba51e17b18b6c802f.webp",
     "static/media/feb26.webp": "/static/media/feb26.286655c318139601455f.webp",
     "static/media/Team Silly.webp": "/static/media/Team Silly.9f082290fafec9c9dd22.webp",
     "static/media/Alice.webp": "/static/media/Alice.9b303867da3bae54148e.webp",
@@ -60,11 +56,11 @@
     "static/media/Pink Powder.webp": "/static/media/Pink Powder.75a2715a42a7666861d8.webp",
     "index.html": "/index.html",
     "main.7c85abf7.css.map": "/static/css/main.7c85abf7.css.map",
-    "main.1e443c28.js.map": "/static/js/main.1e443c28.js.map",
+    "main.6dc8f1db.js.map": "/static/js/main.6dc8f1db.js.map",
     "453.068725cb.chunk.js.map": "/static/js/453.068725cb.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.7c85abf7.css",
-    "static/js/main.1e443c28.js"
+    "static/js/main.6dc8f1db.js"
   ]
 }
