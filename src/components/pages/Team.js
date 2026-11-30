@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Card from 'react-bootstrap/Card';
 
-import Emily from "../../resources/executives/Emily.webp";
+
 import Tobi from "../../resources/executives/Tobi.webp";
 import Jenny from "../../resources/executives/Jenny.webp";
 import Malsha from "../../resources/executives/Malsha.webp";
@@ -36,20 +36,8 @@ import wecsTeam from "../../resources/executives/WECS Team.webp";
 import { Col, Container, Row, Image } from 'react-bootstrap';
 import './team.css';
 
-const emilyBio = {
-  src: Emily, title: <p>President - Emily</p>,
-  shortDescription: <p>Hello everyone and welcome to WECS! I'm Emily, a 4th year Software Engineering student.
-    I revived...</p>,
-  description: <p>
-    Hello everyone and welcome to WECS! I'm Emily, a 4th year Software Engineering student.
-    I revived this club in October 2023 in hopes to create a safe space for gender minorities in ECS, my team and I are constantly working to reach that goal.
-    <br /><br />
-    In my role as president, I work with my VP team to ensure all members of WECS are supported and have everything they need to do their job.
-    I also promote WECS to external organizations through council meetings, speaking events, and advocacy.
-    <br /><br />
-    Outside of WECS, I also lead the Women in Engineering, Science, and Technology (WEST) student club, which provides women with engineering skill development through design projects.
-    But outside of UVic and engineering, I don't have much time, but the time I do have is spent chasing my dog (Minnie) or napping with my cat (Toasty)!
-  </p>
+const purnimaBio = {
+  src: Purnima, title: <p>President - Purnima</p>, description: <p>Hey! My name is Purnima and I am a Computer Science and Psychology double major student.</p>, shortDescription: <p>Hey! My name is Purnima and I am a Computer Science and Psychology double major student.</p>
 };
 const tobiBio = { src: Tobi, title: <p>VP Marketing - Tobi</p>, description: <p>Hi everyone! I’m Tobi, a third-year combined Psychology and Computer Science major. I have been part of WECS since its revival in 2023 as VP Marketing, and as of Fall 2024, HR Director. I love working with the team and am excited to continue working towards our goals of building community and creating opportunities for gender minorities in ECS!</p>, shortDescription: <p>Hi everyone! I’m Tobi, a third-year combined Psychology and Computer Science major. I have been part of...</p> };
 const tanviBio = { src: Tanvi, title: <p>Inclusivity Director - Tanvi</p>, description: <p>Hey everyone! I'm Tanvi, a first-year Engineering student. I love to read, draw, and paint, and I'm super excited to be a part of WECS! I hope to work towards making the community a safe and welcoming environment!</p>, shortDescription: <p>Hey everyone! I'm Tanvi, a first-year Engineering student. I love to read, draw, and paint, and I'm super excited... </p> };
@@ -92,9 +80,6 @@ const muskanBio = {
 };
 const vanyaBio = {
   src: Vanya, title: <p>Community Events Director - Vanya</p>, description: <p>Hi! I am Vanya and I am a third year Computer Science student with a minor in business. I am passionate about travelling and entrepreneurship. I am excited to be a part of WECS team and organize more fun and cool events.!</p>, shortDescription: <p>Hi! I am Vanya and I am a third year Computer Science student with a minor in business...</p>
-};
-const purnimaBio = {
-  src: Purnima, title: <p>Community Events Director - Purnima</p>, description: <p>Hey! My name is Purnima and I am a Computer Science and Psychology double major student. I started the WECS club as of this semester, and am loving it so far. I have a lot of experience in making new and exciting events!</p>, shortDescription: <p>Hey! My name is Purnima and I am a Computer Science and Psychology double major student. I started the WECS club as of this semester, and am loving it so far...</p>
 };
 /*
 const katelynBio = {
@@ -173,10 +158,10 @@ const PhotoGallery = () => {
           <h3>Presidential Team</h3>
           <Col xs={12} md={6}>
             <TeamMemberCard
-              photoSrc={emilyBio.src}
-              title={emilyBio.title}
-              shortDescription={emilyBio.shortDescription}
-              fullDescription={emilyBio.description}
+              photoSrc={purnimaBio.src}
+              title={purnimaBio.title}
+              shortDescription={purnimaBio.shortDescription}
+              fullDescription={purnimaBio.description}
             />
           </Col>
 
@@ -356,14 +341,6 @@ const PhotoGallery = () => {
             />
           </Col>
 
-          <Col xs={12} md={4}>
-            <TeamMemberCard
-              photoSrc={purnimaBio.src}
-              title={purnimaBio.title}
-              shortDescription={purnimaBio.shortDescription}
-              fullDescription={purnimaBio.description}
-            />
-          </Col>
 
           <Col xs={12} md={4} >
             <TeamMemberCard
